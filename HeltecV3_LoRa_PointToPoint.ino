@@ -51,7 +51,7 @@ String paqueteEnv = "";  // El contenido real (Payload)
 // 3. VARIABLES DE GESTIÓN (BUFFER)
 // ==========================================
 // El SX1262 requiere que preparemos el paquete en un array antes de enviarlo.
-byte bufferPaquete[256]; // Nuestra "caja" de envío
+byte bufferPaquete[256]; // Nuestra "frame" de envío
 
 // Variables para "desempaquetar" lo que recibimos
 byte dir_envio     = 0; // ¿Para quién dice la carta que es?
