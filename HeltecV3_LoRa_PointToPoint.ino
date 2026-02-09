@@ -1,6 +1,6 @@
 /*
  * ---------------------------------------------------------------------------
- * ASIGNATURA: SISTEMAS DE SENSORES | MAESTRÍA IOT
+ * 
  * PLATAFORMA: Heltec WiFi LoRa 32 V3 (ESP32-S3 + SX1262)
  * AUTOR: MGTI. Saul Isai Soto Ortiz
  * * OBJETIVO: 
